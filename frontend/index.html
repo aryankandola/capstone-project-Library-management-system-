@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>📚 PokéLibrary</h1>
+
+    <!-- AUTH -->
+    <div id="authSection" class="card">
+        <h2>🔐 Login</h2>
+        <input type="email" id="loginEmail" placeholder="Email">
+        <input type="password" id="loginPassword" placeholder="Password">
+        <button onclick="login()">Login</button>
+
+        <h2>📝 Register</h2>
+        <input type="text" id="registerName" placeholder="Name">
+        <input type="email" id="registerEmail" placeholder="Email">
+        <input type="password" id="registerPassword" placeholder="Password">
+        <button onclick="register()">Register</button>
+    </div>
+
+    <!-- APP -->
+    <div id="appSection" class="card" style="display:none;">
+        <h2>📖 Manage Your Books</h2>
+
+        <div class="form">
+            <input type="text" id="title" placeholder="Book Title">
+            <input type="text" id="author" placeholder="Author">
+            <button onclick="addBook()">➕ Add Book</button>
+        </div>
+
+        <div id="bookList" class="book-grid"></div>
+
+        <button class="logout" onclick="logout()">🚪 Logout</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
